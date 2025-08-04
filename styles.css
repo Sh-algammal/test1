@@ -1,0 +1,123 @@
+/* styles.css */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #222831;
+    color: #EEEEEE;
+    line-height: 1.6;
+}
+
+header {
+    background: #393E46;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+.profile-container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.profile-image {
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+    object-fit: cover;
+    border: 5px solid #00ADB5;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.profile-image:hover {
+    transform: scale(1.1);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.profile-info {
+    text-align: left;
+}
+
+.social-links {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 15px;
+}
+
+.social-links a {
+    color: #00ADB5;
+    text-decoration: none;
+    font-size: 24px;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social-links a:hover {
+    color: #EEEEEE;
+    transform: scale(1.2);
+}
+
+#about {
+    padding: 40px 20px;
+    background: #222831;
+}
+
+.about-container {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.project-image {
+    width: 400px;
+    height: 300px;
+    border-radius: 10px;
+    object-fit: cover;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.project-image:hover {
+    transform: scale(1.1);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.description {
+    flex: 1;
+    text-align: left;
+}
+
+.visit-project {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #00ADB5;
+    color: #222831;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.visit-project:hover {
+    background: #EEEEEE;
+    color: #222831;
+    transform: translateY(-5px);
+}
+
+#cv {
+    padding: 40px 20px;
+    background: #393E46;
+}
+
+footer {
+    text-align: center;
+    padding: 20px 0;
+    background: #222831;
+    color: #EEEEEE;
+}
